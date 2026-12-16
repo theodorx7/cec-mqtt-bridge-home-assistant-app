@@ -38,7 +38,8 @@ https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repositor
 )
 ### Or follow the manual steps
 1. Navigate in your Home Assistant frontend to <kbd>Settings</kbd> → <kbd>Apps</kbd> → <kbd>Install App</kbd> (bottom right).
-2. Click the 3-dots menu at upper right <kbd>⋮</kbd> → <kbd>Repositories</kbd> and add this repository's URL: [https://github.com/theodorx7/cec-mqtt-bridge-home-assistant-app](https://github.com/theodorx7/cec-mqtt-bridge-home-assistant-app)
+2. Click the 3-dots menu at upper right <kbd>⋮</kbd> → <kbd>Repositories</kbd> and add this repository's URL:  
+[https://github.com/theodorx7/cec-mqtt-bridge-home-assistant-app](https://github.com/theodorx7/cec-mqtt-bridge-home-assistant-app)
 3. Refresh the page and find the "HDMI-CEC MQTT Bridge" app.
 
 ## Configuring the CEC port
