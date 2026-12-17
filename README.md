@@ -1,8 +1,6 @@
-![Supports aarch64 Architecture][aarch64-shield]
-![Supports amd64 Architecture][amd64-shield]
-
-[aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
-[amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
+<div align="left">
+ <img src="https://img.shields.io/badge/aarch64-yes-green.svg?style=flat-square" alt="Supports aarch64 Architecture"> &thinsp; <img src="https://img.shields.io/badge/amd64-yes-green.svg?style=flat-square" alt="Supports amd64 Architecture">
+</div>
 
 <h2 align="left">Home Assistant App: HDMI-CEC MQTT Bridge</h2>
 
