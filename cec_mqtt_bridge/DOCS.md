@@ -4,6 +4,8 @@
   <a href="https://github.com/theodorx7/cec-mqtt-bridge-home-assistant-app#donate"><img src="https://img.shields.io/static/v1?label=DONATE&message=USDT%20&labelColor=555&color=26A17B&style=for-the-badge" alt="DONATE USDT"></a> &thinsp; <a href="https://donate.stream/donate_6a8404d5ea133"><img src="https://img.shields.io/badge/DONAT.stream-fc0?style=for-the-badge&logo=heart&logoColor=white" alt="DONAT.stream"></a>
 </div>
 
+<br>
+
 ## Supported hardware
 ### Raspberry Pi 3 / 4 / 5
 - **RPi 4/5 limitation:** connection only via HDMI0 port (closest to the power connector).
@@ -138,8 +140,7 @@ data:
 | `prefix`/cec/rx                      | `raw CEC command string`          | Notify that a raw CEC command string was received.              |
 | `prefix`/cec/tx | `raw CEC command string` | Notify that a raw CEC command string was sent to the CEC bus, including commands triggered internally by the bridge and commands received via `cec/tx/set`. |
 
-
-<br/>
+<br>
 
 <a name="donate"></a>
 ## Support the project
